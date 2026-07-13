@@ -14,6 +14,9 @@
   },
   "homepage": "https://github.com/cotes2020/jekyll-theme-chirpy/",
   "scripts": {
+    "setup": "/opt/homebrew/opt/ruby/bin/bundle install",
+    "dev": "/opt/homebrew/opt/ruby/bin/bundle exec jekyll serve --livereload",
+    "site:build": "/opt/homebrew/opt/ruby/bin/bundle exec jekyll build",
     "build": "concurrently npm:build:*",
     "build:css": "node purgecss.js",
     "build:js": "rollup -c --bundleConfigAsCjs --environment BUILD:production",
